@@ -87,7 +87,7 @@ Result: dark page, original tools, annotations saved by the browser itself.
 ### Option 2: From source
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/pdf-invert.git
+git clone https://github.com/KrispyArc/PDF-Invert.git
 ```
 
 Then follow steps 3 to 6 above and select the cloned folder.
