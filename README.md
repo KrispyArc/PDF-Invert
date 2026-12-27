@@ -1,41 +1,135 @@
-# PDF Invert for Edge 🌙
+<div align="center">
 
-Open PDFs in Microsoft Edge with a dark, inverted page — while keeping Edge's own
-**Draw, Add text, Highlight and Erase** tools working.
+# 🌙 PDF Invert
 
-Edge has no dark mode for the PDF page itself (only the toolbar), and normal dark-mode
-extensions cannot run inside Edge's built-in PDF viewer. This extension works around that:
+### Read PDFs in the dark, without losing your pen.
 
-1. It opens the PDF in Edge's own viewer, embedded in an extension page.
-2. It puts a transparent `backdrop-filter: invert(1) hue-rotate(180deg)` layer on top.
+Open PDFs with a **dark, inverted page** in Microsoft Edge and Google Chrome,
+while the browser's own **Draw, Add text, Highlight and Erase** tools keep working.
+
+[[License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[[Manifest V3](https://img.shields.io/badge/Manifest-V3-blue.svg)](manifest.json)
+[[Tested on Edge](https://img.shields.io/badge/Tested%20on-Microsoft%20Edge-0078D7.svg)](#browser-support)
+[[Tested on Chrome](https://img.shields.io/badge/Tested%20on-Google%20Chrome-4285F4.svg)](#browser-support)
+[[No tracking](https://img.shields.io/badge/Tracking-None-success.svg)](PRIVACY.md)
+
+**Free forever · No accounts · No uploads · No tracking**
+
+</div>
+
+---
+
+## Why this exists
+
+Edge and Chrome have dark mode for the toolbar, but **not for the PDF page itself**.
+Open a textbook at 2 AM and you get a full-screen white flashlight.
+
+Normal dark-mode extensions cannot help either, because browsers block extensions
+from running inside the built-in PDF viewer.
+
+PDF Invert works around that, without replacing the viewer:
+
+1. The PDF opens in the browser's **own PDF viewer**, embedded in an extension page.
+2. A transparent layer sits on top with `backdrop-filter: invert(1) hue-rotate(180deg)`.
 3. The layer has `pointer-events: none`, so every click, pen stroke and text box
-   goes straight to Edge's viewer underneath.
+   goes straight through to the viewer underneath.
 
-## Features
-- PDFs open in dark automatically (can be turned off in the popup)
-- Color-safe mode: diagrams and photos keep colors close to the original
-- Pure invert mode
-- Brightness slider for late-night reading
-- Press `I` to toggle invert
-- Right-click a PDF link → **Open PDF in Dark (Invert)**
-- Drag and drop a PDF onto the viewer page
-- No tracking, no uploads. PDFs never leave your device.
+Result: dark page, original tools, annotations saved by the browser itself.
 
-## Install (developer mode)
-1. Download this repo as ZIP and extract it, or clone it.
-2. Open `edge://extensions` and turn on **Developer mode**.
-3. Click **Load unpacked** and select this folder.
-4. For PDFs stored on your PC: open the extension's **Details** and turn ON
-   **Allow access to file URLs**.
+## ✨ Features
 
-## Known limitations
-- The whole viewer, including Edge's PDF toolbar, is inverted.
-- Some websites block their PDFs from being embedded; use **Original** in the
-  toolbar to open those normally.
-- Annotations are saved by Edge itself, exactly like a normal PDF tab.
+| Feature | What it does |
+| --- | --- |
+| 🌙 **One-tap invert** | Click the extension icon, tap **Invert this PDF** |
+| ⚡ **Auto dark opening** | PDFs open inverted automatically, optional |
+| 🎛️ **Master ON / OFF** | One switch in the popup, no need to disable the extension |
+| 🎨 **Color-safe mode** | Diagrams and photos keep colors close to the original |
+| ◐ **Pure invert mode** | Classic black-and-white inversion |
+| ☀️ **Brightness slider** | Dim it further for late-night reading |
+| ⌨️ **Keyboard shortcut** | Press `I` inside the viewer to toggle invert |
+| 🖱️ **Right-click menu** | Right-click any PDF link → **Open PDF in Dark (Invert)** |
+| 📂 **Drag and drop** | Drop a PDF onto the viewer page |
+| 🔒 **Private by design** | PDFs never leave your device. Nothing is collected. |
 
-## Privacy
-See [PRIVACY.md](PRIVACY.md). Short version: nothing is collected or sent anywhere.
+## 🌐 Browser support
 
-## License
-MIT — see [LICENSE](LICENSE).
+| Browser | Status | Notes |
+| --- | --- | --- |
+| **Microsoft Edge** | ✅ Tested | Full support, including Draw / Add text / Highlight |
+| **Google Chrome** | ✅ Tested | Full support |
+| **Brave** | 🟡 Should work | Chromium based, install manually from the release zip |
+| **Opera / Vivaldi** | 🟡 Should work | Chromium based, install manually from the release zip |
+| **Firefox** | ❌ Not supported | Different extension and PDF viewer architecture |
+
+> One universal zip works for every Chromium browser. There are no
+> browser-specific builds.
+
+## 📥 Install
+
+### Option 1: Universal zip (recommended)
+
+1. Go to the [**Releases**](../../releases) page and download the latest
+   `pdf-invert-v*.zip`. This single zip works on Edge, Chrome and other
+   Chromium browsers.
+2. Extract the zip to a folder you will not delete.
+3. Open your browser's extensions page:
+   - Edge: `edge://extensions`
+   - Chrome: `chrome://extensions`
+   - Brave: `brave://extensions`
+4. Turn on **Developer mode**.
+5. Click **Load unpacked** and select the extracted folder.
+6. For PDFs stored on your computer: open the extension's **Details** and
+   turn ON **Allow access to file URLs**. Every Chromium browser requires
+   this for local files.
+
+### Option 2: From source
+
+```bash
+git clone https://github.com/YOUR-USERNAME/pdf-invert.git
+```
+
+Then follow steps 3 to 6 above and select the cloned folder.
+
+## 🚀 Usage
+
+1. Open any PDF, or click the extension icon and tap **Invert this PDF**.
+2. Draw, highlight and add text exactly like a normal PDF tab.
+3. Press `I` to flip between dark and original.
+4. Use the popup to turn auto-opening, color-safe mode or the whole
+   extension on and off.
+
+## ⚠️ Known limitations
+
+- The whole viewer is inverted, including the PDF toolbar.
+- Pen colors appear inverted on screen, while the saved annotation keeps
+  the color you selected.
+- Some websites block their PDFs from being embedded. Use the **Original**
+  button in the toolbar to open those normally.
+- Annotations are saved by the browser itself, exactly like a normal PDF tab.
+
+## 🔒 Privacy
+
+See [PRIVACY.md](PRIVACY.md). Short version: **nothing is collected, stored
+on a server, or sent anywhere.** PDFs are opened locally, and the only saved
+data is your own settings.
+
+## 🤝 Contributing
+
+Issues and pull requests are welcome. Please keep it dependency-free:
+plain HTML, CSS and JavaScript, no remote code, no analytics.
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## 📄 License
+
+[MIT](LICENSE) — free to use, modify and share.
+
+---
+
+<div align="center">
+
+Made for everyone who reads PDFs at night. 🌙
+
+If this saved your eyes, a ⭐ on the repo means a lot.
+
+</div>
+
