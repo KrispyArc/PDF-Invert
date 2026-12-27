@@ -17,6 +17,8 @@ while the browser's own **Draw, Add text, Highlight and Erase** tools keep worki
 
 </div>
 
+[Normal view vs inverted view](screenshot.png)
+
 ---
 
 ## Why this exists
@@ -100,9 +102,11 @@ Then follow steps 3 to 6 above and select the cloned folder.
 
 ## ⚠️ Known limitations
 
-- The whole viewer is inverted, including the PDF toolbar.
-- Pen colors appear inverted on screen, while the saved annotation keeps
-  the color you selected.
+- The browser's PDF toolbar inside the page is inverted along with the
+  page. The extension's own controls stay normal.
+- In Pure invert mode, pen colors appear inverted on screen. Color-safe
+  mode keeps them close to the original. Either way, the saved annotation
+  keeps the color you selected.
 - Some websites block their PDFs from being embedded. Use the **Original**
   button in the toolbar to open those normally.
 - Annotations are saved by the browser itself, exactly like a normal PDF tab.
@@ -132,4 +136,3 @@ Made for everyone who reads PDFs at night. 🌙
 If this saved your eyes, a ⭐ on the repo means a lot.
 
 </div>
-
