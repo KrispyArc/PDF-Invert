@@ -7,16 +7,21 @@
 Open PDFs with a **dark, inverted page** in Microsoft Edge and Google Chrome,
 while the browser's own **Draw, Add text, Highlight and Erase** tools keep working.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Manifest V3](https://img.shields.io/badge/Manifest-V3-blue.svg)](manifest.json)
-[![Version](https://img.shields.io/badge/Version-1.6.3-purple.svg)](#install)
-[![Tested on Edge](https://img.shields.io/badge/Tested%20on-Microsoft%20Edge-0078D7.svg)](#browser-support)
-[![Tested on Chrome](https://img.shields.io/badge/Tested%20on-Google%20Chrome-4285F4.svg)](#browser-support)
-[![No tracking](https://img.shields.io/badge/Tracking-None-success.svg)](PRIVACY.md)
+[[License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[[Manifest V3](https://img.shields.io/badge/Manifest-V3-blue.svg)](manifest.json)
+[[Version](https://img.shields.io/badge/Version-1.6.3-purple.svg)](#install)
+[[Edge Add-ons](https://img.shields.io/badge/Edge%20Add--ons-In%20Review-orange.svg)](#install)
+[[Tested on Edge](https://img.shields.io/badge/Tested%20on-Microsoft%20Edge-0078D7.svg)](#browser-support)
+[[Tested on Chrome](https://img.shields.io/badge/Tested%20on-Google%20Chrome-4285F4.svg)](#browser-support)
+[[No tracking](https://img.shields.io/badge/Tracking-None-success.svg)](PRIVACY.md)
 
 **Free forever · No accounts · No uploads · No tracking**
 
-![Normal view vs inverted view](screenshot.png)
+> 🟠 **Microsoft Edge Add-ons:** submitted and currently **in review**.
+> Once approved, it will be available for one-click install from the Edge store.
+> Until then, use the universal zip below.
+
+[Normal view vs inverted view](screenshot.png)
 
 </div>
 
@@ -46,10 +51,10 @@ Result: dark page, original tools, annotations saved by the browser itself.
 | --- | --- |
 | 🌙 **One-tap invert** | Click the extension icon, tap **Invert this PDF** |
 | ⚡ **Auto dark opening** | PDFs open inverted automatically, optional |
-| 🖱️ **Right-click menu** | Right-click any PDF link → **Open PDF in Dark (Invert)** |
+| 🖱 **Right-click menu** | Right-click any PDF link → **Open PDF in Dark (Invert)** |
 | 📂 **Drag and drop** | Drop a PDF onto the viewer page |
-| ↩️ **Original button** | Open the PDF normally again, for sites that block embedding |
-| 🎛️ **Master ON / OFF** | One switch in the popup, no need to disable the extension |
+| ↩ **Original button** | Open the PDF normally again, for sites that block embedding |
+| 🎛 **Master ON / OFF** | One switch in the popup, no need to disable the extension |
 
 ### How the page looks
 | Feature | What it does |
@@ -57,7 +62,7 @@ Result: dark page, original tools, annotations saved by the browser itself.
 | 🎨 **Color-safe mode** | Diagrams, photos and highlights keep colors close to the original |
 | ◐ **Pure invert mode** | Classic black-and-white inversion |
 | 🌅 **Sepia mode** | Warm, old-book tint that is softer on the eyes at night |
-| ☀️ **Brightness slider** | Dim the page further for a dark room |
+| ☀ **Brightness slider** | Dim the page further for a dark room |
 | ◑ **Contrast slider** | Make faint scanned notes dark and readable again |
 | 🔖 **Per-PDF settings** | Every PDF remembers its own mode, sepia, brightness and contrast |
 
@@ -82,13 +87,13 @@ Result: dark page, original tools, annotations saved by the browser itself.
 
 | Control panel | Popup |
 | --- | --- |
-| ![Control panel with sepia mode](showcase-panel.png) | ![Extension popup](showcase-popup.png) |
+| [Control panel with sepia mode](showcase-panel.png) | [Extension popup](showcase-popup.png) |
 
 ## 🌐 Browser support
 
 | Browser | Status | Notes |
 | --- | --- | --- |
-| **Microsoft Edge** | ✅ Tested | Full support, including Draw / Add text / Highlight |
+| **Microsoft Edge** | ✅ Tested | Full support, including Draw / Add text / Highlight. Edge Add-ons listing in review |
 | **Google Chrome** | ✅ Tested | Full support |
 | **Brave** | 🟡 Should work | Chromium based, install manually from the release zip |
 | **Opera / Vivaldi** | 🟡 Should work | Chromium based, install manually from the release zip |
@@ -99,7 +104,15 @@ Result: dark page, original tools, annotations saved by the browser itself.
 
 ## 📥 Install
 
-### Option 1: Universal zip (recommended)
+### Option 1: Microsoft Edge Add-ons (coming soon)
+
+PDF Invert v1.6.3 has been submitted to Microsoft Edge Add-ons and is
+currently **in review**. Once it is approved, this section will link
+directly to the store listing for one-click install, with automatic updates.
+
+Until then, use Option 2 below. It is the exact same extension.
+
+### Option 2: Universal zip
 
 1. Go to the [**Releases**](../../releases) page and download the latest
    `pdf-invert-v*.zip`. This single zip works on Edge, Chrome and other
@@ -115,7 +128,7 @@ Result: dark page, original tools, annotations saved by the browser itself.
    turn ON **Allow access to file URLs**. Every Chromium browser requires
    this for local files.
 
-### Option 2: From source
+### Option 3: From source
 
 ```bash
 git clone https://github.com/KrispyArc/PDF-Invert.git
@@ -130,7 +143,7 @@ Then follow steps 3 to 6 above and select the cloned folder.
 3. Press `I` to flip between dark and original, `S` for sepia, `H` to hide the panel.
 4. Use the popup for the master switch, auto-opening, color-safe and sepia defaults.
 
-## ⚠️ Known limitations
+## ⚠ Known limitations
 
 - The browser's PDF toolbar inside the page is inverted along with the
   page. The extension's own controls stay normal.
@@ -146,6 +159,11 @@ Then follow steps 3 to 6 above and select the cloned folder.
 See [PRIVACY.md](PRIVACY.md). Short version: **nothing is collected, stored
 on a server, or sent anywhere.** PDFs are opened locally, and the only saved
 data is your own settings.
+
+## 💬 Support
+
+Found a bug or have a feature idea?
+Open an issue: https://github.com/KrispyArc/PDF-Invert/issues
 
 ## 🤝 Contributing
 
