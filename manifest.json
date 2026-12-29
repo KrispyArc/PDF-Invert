@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "PDF Invert - Dark PDF Reader",
-  "version": "1.4.1",
-  "description": "Open PDFs in Edge's own viewer with inverted dark colors. Draw, add text and highlight still work.",
+  "version": "1.6.3",
+  "description": "Open PDFs with a dark, inverted page in Microsoft Edge and Chrome. Draw, add text and highlight keep working.",
   "permissions": [
     "webNavigation",
     "storage",

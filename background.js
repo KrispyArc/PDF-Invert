@@ -16,3 +16,10 @@ chrome.runtime.onInstalled.addListener(()=>{
 chrome.contextMenus.onClicked.addListener(info=>{
   if(info.menuItemId==="open-dark"&&info.linkUrl)chrome.tabs.create({url:VIEWER+"?file="+encodeURIComponent(info.linkUrl)});
 });
+async function paintBadge(){
+  const s=await chrome.storage.sync.get({enabled:true,invertOn:true});
+  chrome.action.setBadgeText({text:!s.enabled?'OFF':(s.invertOn?'ON':'')});
+  chrome.action.setBadgeBackgroundColor({color:s.invertOn?'#7c5cff':'#555555'});
+}
+chrome.storage.onChanged.addListener((c,a)=>{if(a==='sync'&&(c.invertOn||c.enabled))paintBadge();});
+paintBadge();

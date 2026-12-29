@@ -1,12 +1,16 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>PDF Invert</title><link rel="stylesheet" href="viewer.css"></head><body>
 <div id="drop"><div class="moon">🌙</div><h1>Drop a PDF here</h1>
-<p>Or click to choose a file.<br>The PDF opens in Edge's own viewer with an invert layer on top, so Draw, Add text and Highlight keep working.</p></div>
+<p>Or click to choose a file.<br>The PDF opens in the browser's own viewer with an invert layer on top, so Draw, Add text and Highlight keep working.</p></div>
 <div id="viewer"></div><div id="invert"></div>
+<button id="barToggle" title="Hide / show controls">⌃</button>
 <div id="bar">
 <button id="toggle" title="Shortcut: I">🌙 Invert: ON</button>
 <button id="mode">Mode: Color-safe</button>
+<button id="sepia" title="Shortcut: S">Sepia: OFF</button>
 <label id="brightWrap">☀️ <input id="bright" type="range" min="60" max="115" value="100"></label>
+<label id="contrastWrap">◐ <input id="contrast" type="range" min="80" max="140" value="100"></label>
+<button id="themeBtn">Theme: Purple</button>
 <button id="open">Open PDF</button>
 <button id="original">Original</button>
 </div>
