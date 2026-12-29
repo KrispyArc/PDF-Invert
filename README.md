@@ -7,17 +7,18 @@
 Open PDFs with a **dark, inverted page** in Microsoft Edge and Google Chrome,
 while the browser's own **Draw, Add text, Highlight and Erase** tools keep working.
 
-[[License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[[Manifest V3](https://img.shields.io/badge/Manifest-V3-blue.svg)](manifest.json)
-[[Tested on Edge](https://img.shields.io/badge/Tested%20on-Microsoft%20Edge-0078D7.svg)](#browser-support)
-[[Tested on Chrome](https://img.shields.io/badge/Tested%20on-Google%20Chrome-4285F4.svg)](#browser-support)
-[[No tracking](https://img.shields.io/badge/Tracking-None-success.svg)](PRIVACY.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Manifest V3](https://img.shields.io/badge/Manifest-V3-blue.svg)](manifest.json)
+[![Version](https://img.shields.io/badge/Version-1.6.1-purple.svg)](#install)
+[![Tested on Edge](https://img.shields.io/badge/Tested%20on-Microsoft%20Edge-0078D7.svg)](#browser-support)
+[![Tested on Chrome](https://img.shields.io/badge/Tested%20on-Google%20Chrome-4285F4.svg)](#browser-support)
+[![No tracking](https://img.shields.io/badge/Tracking-None-success.svg)](PRIVACY.md)
 
 **Free forever · No accounts · No uploads · No tracking**
 
-</div>
+![Normal view vs inverted view](screenshot.png)
 
-[Normal view vs inverted view](screenshot.png)
+</div>
 
 ---
 
@@ -40,18 +41,48 @@ Result: dark page, original tools, annotations saved by the browser itself.
 
 ## ✨ Features
 
+### Opening PDFs
 | Feature | What it does |
 | --- | --- |
 | 🌙 **One-tap invert** | Click the extension icon, tap **Invert this PDF** |
 | ⚡ **Auto dark opening** | PDFs open inverted automatically, optional |
-| 🎛️ **Master ON / OFF** | One switch in the popup, no need to disable the extension |
-| 🎨 **Color-safe mode** | Diagrams and photos keep colors close to the original |
-| ◐ **Pure invert mode** | Classic black-and-white inversion |
-| ☀️ **Brightness slider** | Dim it further for late-night reading |
-| ⌨️ **Keyboard shortcut** | Press `I` inside the viewer to toggle invert |
 | 🖱️ **Right-click menu** | Right-click any PDF link → **Open PDF in Dark (Invert)** |
 | 📂 **Drag and drop** | Drop a PDF onto the viewer page |
-| 🔒 **Private by design** | PDFs never leave your device. Nothing is collected. |
+| ↩️ **Original button** | Open the PDF normally again, for sites that block embedding |
+| 🎛️ **Master ON / OFF** | One switch in the popup, no need to disable the extension |
+
+### How the page looks
+| Feature | What it does |
+| --- | --- |
+| 🎨 **Color-safe mode** | Diagrams, photos and highlights keep colors close to the original |
+| ◐ **Pure invert mode** | Classic black-and-white inversion |
+| 🌅 **Sepia mode** | Warm, old-book tint that is softer on the eyes at night |
+| ☀️ **Brightness slider** | Dim the page further for a dark room |
+| ◑ **Contrast slider** | Make faint scanned notes dark and readable again |
+| 🔖 **Per-PDF settings** | Every PDF remembers its own mode, sepia, brightness and contrast |
+
+### Control panel
+| Feature | What it does |
+| --- | --- |
+| ⌃ **Hide / show toggle** | One round button hides the whole panel |
+| 👻 **Auto-hide** | Panel fades away after 3 idle seconds, returns when the mouse comes near |
+| ✋ **Draggable panel** | Drag it anywhere on screen, position is remembered |
+| 🎨 **Themes** | Purple, Blue, Green, Orange and Pink accent colors |
+| 🔢 **ON badge** | The extension icon shows **ON** while invert is active |
+
+### Keyboard shortcuts
+| Key | Action |
+| --- | --- |
+| `I` | Invert on / off |
+| `H` | Hide / show panel |
+| `S` | Sepia on / off |
+| `+` / `-` | Brightness up / down |
+
+## 📸 Showcase
+
+| Control panel | Popup |
+| --- | --- |
+| ![Control panel with sepia mode](showcase-panel.png) | ![Extension popup](showcase-popup.png) |
 
 ## 🌐 Browser support
 
@@ -96,9 +127,8 @@ Then follow steps 3 to 6 above and select the cloned folder.
 
 1. Open any PDF, or click the extension icon and tap **Invert this PDF**.
 2. Draw, highlight and add text exactly like a normal PDF tab.
-3. Press `I` to flip between dark and original.
-4. Use the popup to turn auto-opening, color-safe mode or the whole
-   extension on and off.
+3. Press `I` to flip between dark and original, `S` for sepia, `H` to hide the panel.
+4. Use the popup for the master switch, auto-opening, color-safe and sepia defaults.
 
 ## ⚠️ Known limitations
 
@@ -108,7 +138,7 @@ Then follow steps 3 to 6 above and select the cloned folder.
   mode keeps them close to the original. Either way, the saved annotation
   keeps the color you selected.
 - Some websites block their PDFs from being embedded. Use the **Original**
-  button in the toolbar to open those normally.
+  button in the panel to open those normally.
 - Annotations are saved by the browser itself, exactly like a normal PDF tab.
 
 ## 🔒 Privacy
