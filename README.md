@@ -9,7 +9,7 @@ while the browser's own **Draw, Add text, Highlight and Erase** tools keep worki
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-blue.svg)](manifest.json)
-[![Version](https://img.shields.io/badge/Version-1.6.1-purple.svg)](#install)
+[![Version](https://img.shields.io/badge/Version-1.6.3-purple.svg)](#install)
 [![Tested on Edge](https://img.shields.io/badge/Tested%20on-Microsoft%20Edge-0078D7.svg)](#browser-support)
 [![Tested on Chrome](https://img.shields.io/badge/Tested%20on-Google%20Chrome-4285F4.svg)](#browser-support)
 [![No tracking](https://img.shields.io/badge/Tracking-None-success.svg)](PRIVACY.md)
