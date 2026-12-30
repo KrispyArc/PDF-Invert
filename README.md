@@ -9,7 +9,7 @@ while the browser's own **Draw, Add text, Highlight and Erase** tools keep worki
 
 [[License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [[Manifest V3](https://img.shields.io/badge/Manifest-V3-blue.svg)](manifest.json)
-[[Version](https://img.shields.io/badge/Version-1.6.3-purple.svg)](#install)
+[[Version](https://img.shields.io/badge/Version-1.6.4-purple.svg)](#install)
 [[Edge Add-ons](https://img.shields.io/badge/Edge%20Add--ons-In%20Review-orange.svg)](#install)
 [[Tested on Edge](https://img.shields.io/badge/Tested%20on-Microsoft%20Edge-0078D7.svg)](#browser-support)
 [[Tested on Chrome](https://img.shields.io/badge/Tested%20on-Google%20Chrome-4285F4.svg)](#browser-support)
@@ -17,9 +17,8 @@ while the browser's own **Draw, Add text, Highlight and Erase** tools keep worki
 
 **Free forever · No accounts · No uploads · No tracking**
 
-> 🟠 **Microsoft Edge Add-ons:** submitted and currently **in review**.
-> Once approved, it will be available for one-click install from the Edge store.
-> Until then, use the universal zip below.
+> 🟢 **Now live on Microsoft Edge Add-ons:** [**Get PDF Invert**](https://microsoftedge.microsoft.com/addons/detail/pdf-invert-dark-pdf-rea/cccfojdoghbdfoedjdfjhgcbndoodfgl)
+> One-click install with automatic updates.
 
 [Normal view vs inverted view](screenshot.png)
 
@@ -93,7 +92,7 @@ Result: dark page, original tools, annotations saved by the browser itself.
 
 | Browser | Status | Notes |
 | --- | --- | --- |
-| **Microsoft Edge** | ✅ Tested | Full support, including Draw / Add text / Highlight. Edge Add-ons listing in review |
+| **Microsoft Edge** | ✅ Tested | Full support, including Draw / Add text / Highlight. [Get it on Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/pdf-invert-dark-pdf-rea/cccfojdoghbdfoedjdfjhgcbndoodfgl) |
 | **Google Chrome** | ✅ Tested | Full support |
 | **Brave** | 🟡 Should work | Chromium based, install manually from the release zip |
 | **Opera / Vivaldi** | 🟡 Should work | Chromium based, install manually from the release zip |
@@ -104,13 +103,13 @@ Result: dark page, original tools, annotations saved by the browser itself.
 
 ## 📥 Install
 
-### Option 1: Microsoft Edge Add-ons (coming soon)
+### Option 1: Microsoft Edge Add-ons (recommended for Edge)
 
-PDF Invert v1.6.3 has been submitted to Microsoft Edge Add-ons and is
-currently **in review**. Once it is approved, this section will link
-directly to the store listing for one-click install, with automatic updates.
+[**Get PDF Invert on Microsoft Edge Add-ons**](https://microsoftedge.microsoft.com/addons/detail/pdf-invert-dark-pdf-rea/cccfojdoghbdfoedjdfjhgcbndoodfgl)
 
-Until then, use Option 2 below. It is the exact same extension.
+One click, no zip, and updates arrive automatically.
+After installing, for PDFs stored on your computer: open the extension's
+**Details** and turn ON **Allow access to file URLs**.
 
 ### Option 2: Universal zip
 
